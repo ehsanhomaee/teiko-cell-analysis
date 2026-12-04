@@ -6,7 +6,7 @@ a responder vs non-responder comparison for melanoma patients on miraclib, and
 a baseline cohort summary. Results are shown in an interactive Streamlit
 dashboard.
 
-**Dashboard:** <https://teiko-cell-analysis-ehsan.streamlit.app/> (hosted on
+**Dashboard:** <https://teiko-cell-analysis-ehsanhomaee.streamlit.app/> (hosted on
 Streamlit Community Cloud; the first load after a period of inactivity can take
 a minute while the app wakes up and builds its database).
 
