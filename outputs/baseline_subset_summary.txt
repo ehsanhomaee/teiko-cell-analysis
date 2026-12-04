@@ -1,0 +1,17 @@
+Melanoma, miraclib, PBMC, day 0: 656 samples from 656 subjects
+
+Samples per project
+project  n_samples
+   prj1        384
+   prj3        272
+
+Subjects by response
+     response  n_subjects
+non-responder         325
+    responder         331
+
+Subjects by sex
+   sex  n_subjects
+female         312
+  male         344
+

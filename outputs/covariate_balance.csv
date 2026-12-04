@@ -1,0 +1,5 @@
+variable,responders,non_responders,test,p_value
+male (%),55.5891,49.2308,chi-square,0.120609
+age (median),65,63,Mann-Whitney U,0.406087
+prj1 (%),58.9124,58.1538,chi-square,0.906136
+prj3 (%),41.0876,41.8462,chi-square,0.906136
